@@ -1,5 +1,7 @@
 # OnePlus 13T 内核 ABI 探测
 
+[![ABI probe](https://github.com/TanCan1998/oneplus-13t-kernel-crc-check/actions/workflows/crc-probe.yml/badge.svg?branch=main)](https://github.com/TanCan1998/oneplus-13t-kernel-crc-check/actions/workflows/crc-probe.yml)
+
 在免费 GitHub runner 上编译社区内核树，判定它的 ABI 能否与一加 13T（PKX110）出厂 vendor 模块配套。
 
 **只做离线判定，不涉及任何设备操作。**
